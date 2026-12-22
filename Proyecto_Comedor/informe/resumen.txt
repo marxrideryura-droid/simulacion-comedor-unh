@@ -1,0 +1,5 @@
+Máquina - entre personas (s): mín 5.0 | prom 10.6 | máx 17.0 | n=32
+Máquina - escaneo (s): mín 3 | prom 4.8 | máx 6 | n=33
+Mostrador - entre personas (s): mín 2.0 | prom 6.7 | máx 14.0 | n=32
+Mostrador - servido (s): mín 2 | prom 4.2 | máx 6 | n=33
+Comida (min): mín 10 | prom 14.6 | máx 20 | n=14
